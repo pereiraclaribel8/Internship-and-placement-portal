@@ -1,0 +1,293 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   LIGHT THEME GLOBAL OVERRIDES
+   Remaps dark-mode Tailwind classes to light equivalents
+   ============================================ */
+
+/* --- Main background overrides --- */
+.bg-\[\#020617\] {
+  background-color: #f8fafc !important; /* slate-50 */
+}
+.bg-\[\#0f172a\] {
+  background-color: #ffffff !important;
+}
+.bg-\[\#1C2B40\] {
+  background-color: #f1f5f9 !important; /* slate-100 */
+}
+.bg-\[\#1b2430\] {
+  background-color: #f1f5f9 !important;
+}
+.bg-\[\#273A50\] {
+  background-color: #e2e8f0 !important; /* slate-200 */
+}
+.bg-\[\#374a60\] {
+  background-color: #e2e8f0 !important;
+}
+
+/* --- Slate background overrides --- */
+.bg-slate-800\/40,
+.bg-slate-800\/50,
+.bg-slate-800\/20 {
+  background-color: #ffffff !important;
+}
+.bg-slate-800 {
+  background-color: #f1f5f9 !important;
+}
+.bg-slate-900 {
+  background-color: #f8fafc !important;
+}
+.bg-slate-900\/50,
+.bg-slate-900\/30 {
+  background-color: #f1f5f9 !important;
+}
+.bg-slate-950\/80 {
+  background-color: rgba(241, 245, 249, 0.9) !important;
+}
+.bg-slate-700 {
+  background-color: #e2e8f0 !important;
+}
+.bg-slate-700\/50,
+.bg-slate-700\/30 {
+  background-color: rgba(226, 232, 240, 0.5) !important;
+}
+.bg-slate-600 {
+  background-color: #cbd5e1 !important;
+}
+
+/* --- Gray background overrides --- */
+.bg-gray-900\/60,
+.bg-gray-900\/80 {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+/* --- Border overrides --- */
+.border-slate-800,
+.border-slate-700,
+.border-slate-600,
+.border-slate-600\/50 {
+  border-color: #e2e8f0 !important;
+}
+.border-gray-700 {
+  border-color: #d1d5db !important;
+}
+.divide-slate-700\/50 > :not([hidden]) ~ :not([hidden]),
+.divide-slate-700 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2e8f0 !important;
+}
+.border-slate-800\/50 {
+  border-color: #e2e8f0 !important;
+}
+
+/* --- Text color overrides --- */
+.text-white {
+  color: #1e293b !important; /* slate-800 */
+}
+.text-slate-200,
+.text-slate-300 {
+  color: #334155 !important; /* slate-700 */
+}
+.text-slate-400 {
+  color: #64748b !important; /* slate-500 */
+}
+.text-slate-500 {
+  color: #94a3b8 !important; /* slate-400 */
+}
+.text-\[\#e0e0e0\] {
+  color: #334155 !important;
+}
+.text-gray-400 {
+  color: #6b7280 !important;
+}
+
+/* --- Input/Form field overrides --- */
+input.bg-slate-800,
+input.bg-slate-900\/50,
+input.bg-\[\#020617\],
+input.bg-\[\#273A50\],
+input.bg-\[\#374a60\],
+textarea.bg-slate-800,
+textarea.bg-slate-900\/50,
+textarea.bg-\[\#273A50\],
+select.bg-slate-800,
+select.bg-slate-900\/50,
+select.bg-\[\#273A50\],
+select.bg-\[\#374a60\],
+input.bg-slate-900,
+textarea.bg-slate-900,
+select.bg-slate-900 {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #d1d5db !important;
+}
+
+input.text-white,
+textarea.text-white,
+select.text-white {
+  color: #1e293b !important;
+}
+
+.placeholder-slate-500::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* --- Shadow overrides --- */
+.shadow-2xl {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* --- Modal/Overlay overrides --- */
+.bg-black\/60,
+.bg-black\/50,
+.bg-black\/70,
+.bg-black\/80 {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+/* --- Table overrides --- */
+thead.bg-slate-900\/50 {
+  background-color: #f8fafc !important;
+}
+thead .text-slate-500 {
+  color: #64748b !important;
+}
+tbody .text-slate-300 {
+  color: #334155 !important;
+}
+
+/* --- Card hover states --- */
+.hover\:bg-slate-800\/50:hover,
+.hover\:bg-slate-700\/30:hover,
+.hover\:bg-slate-800\/40:hover,
+.hover\:bg-slate-800\/20:hover {
+  background-color: #f1f5f9 !important;
+}
+.hover\:bg-slate-800:hover {
+  background-color: #f1f5f9 !important;
+}
+.hover\:bg-slate-700:hover {
+  background-color: #e2e8f0 !important;
+}
+.hover\:bg-slate-600:hover {
+  background-color: #cbd5e1 !important;
+}
+.hover\:text-white:hover {
+  color: #1e293b !important;
+}
+
+/* --- Status badge overrides --- */
+.bg-slate-700\/50 {
+  background-color: #f1f5f9 !important;
+}
+
+/* --- Specific component overrides --- */
+
+/* Login page */
+.bg-\[#0f172a\] {
+  background-color: #f8fafc !important;
+}
+.bg-slate-800\/50.backdrop-blur-xl {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Welcome page */
+.bg-gray-900\/80.backdrop-blur-sm {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Notification badge colors - keep as-is for visibility */
+
+/* Keep colored buttons readable */
+button.bg-red-500,
+button.bg-green-500,
+button.bg-blue-500,
+button.bg-yellow-500,
+button.bg-purple-600,
+button.bg-green-600,
+button.bg-red-600,
+a.bg-purple-600,
+a.bg-green-600,
+a.bg-red-600,
+button.bg-purple-600,
+.bg-red-500.text-white,
+.bg-green-500.text-white,
+.bg-yellow-500.text-slate-900 {
+  color: white !important;
+}
+
+/* Keep button text white for colored buttons */
+.bg-blue-600,
+.bg-green-600,
+.bg-red-600,
+.bg-purple-600,
+.bg-yellow-500 {
+  color: white !important;
+}
+.bg-yellow-500 {
+  color: #0f172a !important;
+}
+
+/* Ensure active sidebar items keep white text */
+.bg-red-500 > span,
+.bg-red-500 > svg,
+.bg-green-500 > span,
+.bg-green-500 > svg {
+  color: white !important;
+}
+
+/* Student dashboard stat cards */
+.bg-slate-900\/50.border.border-slate-800 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Keep the animate-pulse loading text visible */
+.animate-pulse.text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+/* Scrollbar styling for light theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Shared portal background theme */
+.portal-theme-bg {
+  background:
+    radial-gradient(circle at 14% 24%, rgba(244, 180, 0, 0.24), transparent 42%),
+    radial-gradient(circle at 88% 16%, rgba(15, 118, 110, 0.2), transparent 38%),
+    linear-gradient(160deg, #f8f3e9 0%, #f2e5cf 45%, #dbeee4 100%);
+  background-attachment: fixed;
+}
+
+.portal-main-pane {
+  background: transparent;
+}
+
+.portal-glass-sidebar {
+  background-color: rgba(255, 255, 255, 0.74);
+  border-right: 1px solid rgba(148, 163, 184, 0.35);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 36px rgba(15, 23, 42, 0.08);
+}
+
+.portal-auth-card {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: rgba(148, 163, 184, 0.35);
+  backdrop-filter: blur(10px);
+}

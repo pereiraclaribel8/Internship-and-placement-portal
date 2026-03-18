@@ -1,0 +1,67 @@
+-- database: ./project.db
+
+-- 1. Verification for Placements
+CREATE TABLE tbl_verify_placement (
+    verify_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    placement_id INTEGER NOT NULL,
+    faculty_id VARCHAR(255) NOT NULL,
+    status TEXT CHECK(status IN ('Pending', 'Verified', 'Rejected')) DEFAULT 'Pending',
+    remarks TEXT,
+    verified_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (placement_id) REFERENCES tbl_placement (placement_id) ON DELETE CASCADE,
+    FOREIGN KEY (faculty_id) REFERENCES tbl_faculty (Employee_id)
+);
+
+-- 2. Verification for Higher Studies
+CREATE TABLE tbl_verify_higher_study (
+    verify_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    study_id INTEGER NOT NULL,
+    faculty_id VARCHAR(255) NOT NULL,
+    status TEXT CHECK(status IN ('Pending', 'Verified', 'Rejected')) DEFAULT 'Pending',
+    remarks TEXT,
+    verified_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (study_id) REFERENCES tbl_higher_study (Study_id) ON DELETE CASCADE,
+    FOREIGN KEY (faculty_id) REFERENCES tbl_faculty (Employee_id)
+);
+
+-- 3. Verification for Competitive Exams
+CREATE TABLE tbl_verify_comp_exam (
+    verify_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    exam_id INTEGER NOT NULL,
+    faculty_id VARCHAR(255) NOT NULL,
+    status TEXT CHECK(status IN ('Pending', 'Verified', 'Rejected')) DEFAULT 'Pending',
+    remarks TEXT,
+    verified_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (exam_id) REFERENCES tbl_comp_exam (Exam_id) ON DELETE CASCADE,
+    FOREIGN KEY (faculty_id) REFERENCES tbl_faculty (Employee_id)
+);
+
+-- 4. Verification for Startups
+CREATE TABLE tbl_verify_startup (
+    verify_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    startup_id INTEGER NOT NULL,
+    faculty_id VARCHAR(255) NOT NULL,
+    status TEXT CHECK(status IN ('Pending', 'Verified', 'Rejected')) DEFAULT 'Pending',
+    remarks TEXT,
+    verified_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (startup_id) REFERENCES tbl_startup (Startup_id) ON DELETE CASCADE,
+    FOREIGN KEY (faculty_id) REFERENCES tbl_faculty (Employee_id)
+);
+
+-- 5. Verification for Internships
+CREATE TABLE tbl_verify_internship (
+    verify_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    internship_id INTEGER NOT NULL,
+    faculty_id VARCHAR(255) NOT NULL,
+    status TEXT CHECK(status IN ('Pending', 'Verified', 'Rejected')) DEFAULT 'Pending',
+    remarks TEXT,
+    verified_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (internship_id) REFERENCES tbl_internship (Internship_id) ON DELETE CASCADE,
+    FOREIGN KEY (faculty_id) REFERENCES tbl_faculty (Employee_id)
+);
+
+
+
+
+
+
